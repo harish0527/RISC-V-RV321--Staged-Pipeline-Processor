@@ -80,3 +80,7 @@ Designed and implemented as a personal VLSI and digital design project.
 
 <img width="1537" height="697" alt="image" src="https://github.com/user-attachments/assets/9658cb2b-d109-4a6f-b466-8a618855dc39" />
 
+OUTPUT
+<img width="1517" height="725" alt="image" src="https://github.com/user-attachments/assets/0c8dc44c-894f-4bf3-82f1-dcddc09bb50b" />
+
+
