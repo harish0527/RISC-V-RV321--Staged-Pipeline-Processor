@@ -77,3 +77,6 @@ Designed and implemented as a personal VLSI and digital design project.
 
 **Project:** 5-Stage Pipelined RISC-V RV32I Processor  
 **Language:** Verilog HDL
+
+<img width="1537" height="697" alt="image" src="https://github.com/user-attachments/assets/9658cb2b-d109-4a6f-b466-8a618855dc39" />
+
